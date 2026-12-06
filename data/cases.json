@@ -1,11 +1,11 @@
 {
-  "total": 216,
-  "active": 86,
+  "total": 220,
+  "active": 81,
   "states": 3,
   "latestMonth": "December",
   "latestMonthYear": "December 2026",
-  "latestMonthCases": 19,
-  "latestDetection": "2026-12-04",
+  "latestMonthCases": 23,
+  "latestDetection": "2026-12-05",
   "byMonth": [
     {
       "month": "June 2026",
@@ -33,7 +33,7 @@
     },
     {
       "month": "December 2026",
-      "total": 19
+      "total": 23
     }
   ],
   "checked": "2026-12-05",
