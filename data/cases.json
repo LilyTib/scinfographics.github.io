@@ -1,11 +1,11 @@
 {
-  "total": 320,
-  "active": 106,
+  "total": 322,
+  "active": 105,
   "states": 3,
   "latestMonth": "December",
   "latestMonthYear": "December 2026",
-  "latestMonthCases": 123,
-  "latestDetection": "2026-12-23",
+  "latestMonthCases": 125,
+  "latestDetection": "2026-12-24",
   "byMonth": [
     {
       "month": "June 2026",
@@ -33,10 +33,10 @@
     },
     {
       "month": "December 2026",
-      "total": 123
+      "total": 125
     }
   ],
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "countBasis": "Domestic animal cases (USDA Case Type = Domestic)",
   "source": "https://www.aphis.usda.gov/animals/animal-health/livestock-and-poultry-disease/stop-screwworm/current-status/confirmed"
 }
